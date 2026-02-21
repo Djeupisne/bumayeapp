@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_main">#0E1621</color>
+    <color name="background_card">#182533</color>
+    <color name="divider_color">#263645</color>
+    <color name="accent_blue">#5B9BD3</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#6D7A86</color>
+    <color name="text_gray">#8E9EA9</color>
+    <color name="icon_premium">#A36EEB</color>
+    <color name="icon_stars">#F5B541</color>
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <string name="form_title">Formulaire d\'inscription</string>
+    <string name="label_lastname">Nom *</string>
+    <string name="label_firstname">Prénom *</string>
+    <string name="label_birthdate">Date de naissance *</string>
+    <string name="label_field">Filière *</string>
+    <string name="label_gender">Sexe *</string>
+    <string name="label_conditions">J\'accepte les conditions</string>
+    <string name="button_register">S\'inscrire</string>
+
+    <string name="hint_lastname">Entrez votre nom</string>
+    <string name="hint_firstname">Entrez votre prénom</string>
+    <string name="hint_birthdate">Cliquez pour choisir une date</string>
+
+    <string name="gender_male">Masculin</string>
+    <string name="gender_female">Féminin</string>
+
+
+    <string name="view_logo">👤</string>
+    <string name="login">Connexion</string>
+
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+
+    <string name="hint_email">Entrez votre email</string>
+    <string name="hint_password">Entrez votre mot de passe</string>
+
+    <string name="view_password">👁️</string>
+    <string name="connect">Se connecter</string>
+    <string name="not_count">Pas de compte ?</string>
+    <string name="space"> </string>
+    <string name="register">S\'inscrire</string>
+
+
+    <string name="return_app">Retour</string>
+    <string name="setting">Paramètres</string>
+    <string name="search">Rechercher</string>
+
+
+    <string name="profil_name">DK</string>
+    <string name="user_name">Djeupisne Kouadio</string>
+    <string name="name_user">Djeupisne Kouadio</string>
+
+    <string name="description">Dernière connexion aujourd\'hui à 09:30</string>
+    <string name="QR_code">Code QR</string>
+
+
+    <string name="meta_verified">Meta vérifié</string>
+    <string name="profil_verified">Compte personnel vérifié</string>
+
+    <string name="compte">Compte</string>
+    <string name="security_notification">Sécurité, notifications, langues</string>
+
+    <string name="confidentialite">Confidentialité</string>
+    <string name="contactage_securite">Contactage, sécurité des messages</string>
+
+    <string name="Avatar">Avatar</string>
+    <string name="profil_modied">Créer, modifier votre avatar</string>
+
+    <string name="Favoris">Favoris</string>
+    <string name="add_retract">Ajouter, retirer des messages</string>
+
+    <string name="Discussions">Discussions</string>
+    <string name="theme_fond">Thèmes, fonds d\'écran</string>
+
+    <string name="Notifications">Notifications</string>
+    <string name="sonore_message">Sons, notifications des messages</string>
+
+    <string name="stockage_donnees">Stockage et données</string>
+    <string name="use_network">Utilisation du réseau, téléchargement automatique</string>
+
+    <string name="accessibilite">Accessibilité</string>
+
+
+    <string name="app_name">Mon Application</string>
+    <string name="error_required_field">Ce champ est obligatoire</string>
+    <string name="success_registration">Inscription réussie !</string>
+    <string name="success_login">Connexion réussie !</string>
+
+</resources>

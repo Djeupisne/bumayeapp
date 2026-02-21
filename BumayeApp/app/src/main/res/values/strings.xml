@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bumaye App</string>
+    <string name="nom">DJEUPISNE</string>
+    <string name="about_app_name">Bumaye App</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_developer">Développé par Djeupisne</string>
+    <string name="about_description">Application de gestion de clients pour couturier</string>
+
+    <string name="title_main_activity">Clients Bumaye</string>
+    <string name="title_add_client">Ajouter Client</string>
+    <string name="title_edit_client">Modifier Client</string>
+    <string name="title_client_detail">Détails Client</string>
+
+    <string name="btn_add">+ Ajouter</string>
+    <string name="number_s">0123456789</string>
+    <string name="name_second">Nom Prénom</string>
+    <string name="DJ">DJ</string>
+    <string name="zero">0</string>
+    <string name="zero_F">0 FCFA</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="name_client">Nom du client</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_modify">Modifier</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="number">+228 93 36 01 50</string>
+    <string name="number_t">+228 93 36 01 50</string>
+    <string name="Changer_photo">Changer photo</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="btn_edit">Modifier</string>
+    <string name="btn_back">Retour</string>
+    <string name="aucune_remarque">Aucune remarque</string>
+    <string name="autre_remarque">Autres mesures / remarques</string>
+
+    <string name="action_search">Rechercher</string>
+    <string name="action_settings">Paramètres</string>
+    <string name="action_about">À propos</string>
+    <string name="action_help">Aide</string>
+    <string name="cm">- cm</string>
+    <string name="bas">Bas</string>
+    <string name="genoux">Tour genoux</string>
+    <string name="T_cuisse">Tour cuisse</string>
+    <string name="Poitrine">Poitrine</string>
+    <string name="epaule">Épaule</string>
+    <string name="Mensurations_du_client">Mensurations du client</string>
+    <string name="Longueur_robe">Longueur robe</string>
+    <string name="Informations_générales">Informations générales</string>
+    <string name="Ceinture">Ceinture</string>
+    <string name="Situation_financière">Situation financière</string>
+    <string name="Longueur_taille">Longueur taille</string>
+    <string name="Hanche">Hanche</string>
+    <string name="Tour_ventrale">Tour ventrale</string>
+    <string name="Longueur_corsage">Longueur corsage</string>
+    <string name="Longueur_jupe">Longueur jupe</string>
+    <string name="Longueur_manche">Longueur manche</string>
+    <string name="Taille_manche">Taille manche</string>
+    <string name="L_genoux">Longueur genoux</string>
+    <string name="Longueur_pantalon">Longueur pantalon</string>
+    <string name="Longueur_robe_courte">Longueur robe courte</string>
+
+    <string name="section_contact_info">Informations de contact</string>
+    <string name="section_order_info">Informations de commande</string>
+    <string name="section_financial_info">Informations financières</string>
+    <string name="section_body_measurements">Mesures corporelles</string>
+    <string name="section_additional_info">Informations supplémentaires</string>
+
+    <string name="label_personal_info">Informations Personnelles</string>
+    <string name="label_order_tracking">Suivi de Commande</string>
+    <string name="label_payment">Paiement</string>
+    <string name="label_measurements">Mesures (en cm)</string>
+    <string name="label_other_measurements">Autres mesures</string>
+
+    <string name="hint_name">Nom et Prénoms *</string>
+    <string name="hint_phone">Téléphone *</string>
+    <string name="hint_order_date">Date de commande *</string>
+    <string name="date_commande">15/01/2024</string>
+    <string name="hint_delivery_date">Date de livraison *</string>
+    <string name="hint_total_amount">Somme totale (FCFA) *</string>
+    <string name="hint_advance">Avance (FCFA) *</string>
+    <string name="hint_balance">Reste</string>
+    <string name="hint_other_notes">Autres mesures (notes, spécifications...)</string>
+    <string name="photo_client">Photo du client</string>
+    <string name="nom_prenom">Nom et prénoms</string>
+    <string name="telephone">Téléphone</string>
+    <string name="date_ajout">Date d\'ajout</string>
+    <string name="somme_totale">Somme totale</string>
+    <string name="filter_button">Filtrer les clients</string>
+    <string name="avance">Avance</string>
+    <string name="reste_payer">Reste à payer</string>
+    <string name="hint_shoulder">Épaule</string>
+    <string name="hint_chest">Poitrine</string>
+    <string name="hint_waist_length">Longueur taille</string>
+    <string name="hint_belly_circumference">Tour ventrale</string>
+    <string name="hint_hip">Hanche</string>
+    <string name="hint_bodice_length">Longueur corsage</string>
+    <string name="hint_belt">Ceinture</string>
+    <string name="hint_skirt_length">Longueur jupe</string>
+    <string name="hint_dress_length">Longueur robe</string>
+    <string name="hint_sleeve_length">Longueur manche</string>
+    <string name="hint_sleeve_size">Taille manche</string>
+    <string name="hint_pants_length">Longueur pantalon</string>
+    <string name="hint_short_dress_length">Longueur robe courte</string>
+    <string name="hint_thigh_circumference">Tour cuisse</string>
+    <string name="hint_knee_length">Longueur genoux</string>
+    <string name="hint_knee_circumference">Tour genoux</string>
+    <string name="hint_bottom">Bas</string>
+
+    <string name="msg_client_added">Client ajouté avec succès</string>
+    <string name="msg_client_updated">Client modifié avec succès</string>
+    <string name="msg_client_deleted">Client supprimé avec succès</string>
+    <string name="msg_no_clients">Aucun client enregistré</string>
+    <string name="msg_sample_data_loaded">Données de test chargées</string>
+
+    <string name="success_saved">Enregistré avec succès</string>
+    <string name="success_deleted">Supprimé avec succès</string>
+    <string name="success_updated">Mis à jour avec succès</string>
+
+    <string name="error_required_field">Ce champ est obligatoire</string>
+    <string name="error_invalid_phone">Numéro invalide (8-12 chiffres)</string>
+    <string name="error_invalid_date">Date invalide (format: JJ/MM/AAAA)</string>
+    <string name="error_delivery_before_order">La livraison doit être après la commande</string>
+    <string name="error_invalid_amount">Montant invalide</string>
+    <string name="error_negative_amount">Le montant doit être positif</string>
+    <string name="error_negative_advance">L\'avance ne peut être négative</string>
+    <string name="error_advance_exceeds_total">L\'avance ne peut pas dépasser la somme totale</string>
+    <string name="error_zero_amount">Le montant doit être supérieur à 0</string>
+
+    <string name="error_network">Erreur de connexion</string>
+    <string name="error_server">Erreur serveur</string>
+    <string name="error_unknown">Erreur inconnue</string>
+    <string name="error_data_not_found">Données non trouvées</string>
+
+    <string name="dialog_options_title">Options pour %s</string>
+    <string name="dialog_delete_title">Confirmation</string>
+    <string name="dialog_delete_message">Voulez-vous vraiment supprimer %s ?</string>
+
+    <string name="option_modify">Modifier</string>
+    <string name="option_delete">Supprimer</string>
+    <string name="option_cancel">Annuler</string>
+
+    <string name="confirm_save">Enregistrer les modifications ?</string>
+    <string name="confirm_exit">Quitter sans enregistrer ?</string>
+    <string name="confirm_delete_all">Supprimer tous les clients ?</string>
+
+    <string name="text_not_provided">Non renseigné</string>
+    <string name="text_none">Aucune</string>
+    <string name="Totale">Total</string>
+    <string name="Totale_p">50 000 FCFAl</string>
+    <string name="Reste">Reste</string>
+    <string name="Livraison">Livraison</string>
+    <string name="date_t">15/12/2025</string>
+    <string name="Avancet">Avance</string>
+    <string name="prix">25 000 FCFA</string>
+    <string name="default_text">-</string>
+    <string name="empty_list">Aucun client à afficher</string>
+
+    <string name="text_balance_format">Reste: %s FCFA</string>
+    <string name="text_currency_suffix"> FCFA</string>
+    <string name="text_order_date">Commande: %s</string>
+    <string name="text_delivery_date">Livraison: %s</string>
+    <string name="text_estimated_delivery">Livraison estimée: %s</string>
+    <string name="text_total_clients">Total clients</string>
+    <string name="text_today_orders">Aujourd\'hui</string>
+
+    <string name="label_total_amount">Total</string>
+    <string name="label_total_paid">Payé</string>
+    <string name="label_remaining_balance">Solde restant</string>
+    <string name="label_payment_status">Statut paiement</string>
+
+    <string name="status_balance_paid">Solde réglé</string>
+    <string name="status_balance_pending">Solde en attente: %s FCFA</string>
+
+    <string name="date_format">dd/MM/yyyy</string>
+    <string name="date_today">Aujourd\'hui</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_fcfa">FCFA</string>
+
+    <string name="info_calculating_balance">Calcul automatique du reste</string>
+    <string name="info_default_delivery">Livraison par défaut: 7 jours après commande</string>
+    <string name="info_measurements_optional">Les mesures sont optionnelles</string>
+    <string name="info_required_fields">* Champs obligatoires</string>
+    <string name="info_total_clients">Total clients: %d</string>
+    <string name="info_total_balance">Solde total: %s FCFA</string>
+    <string name="info_today_orders">Commandes aujourd\'hui: %d</string>
+
+    <string name="status_pending">En attente</string>
+    <string name="status_in_progress">En cours</string>
+    <string name="status_completed">Terminé</string>
+    <string name="status_delivered">Livré</string>
+    <string name="view_details">Détails du Client</string>
+
+    <string name="placeholder_name">Ex: Dupont Jean</string>
+    <string name="placeholder_phone">Ex: 0123456789</string>
+    <string name="placeholder_total">Ex: 50000</string>
+    <string name="placeholder_advance">Ex: 25000</string>
+
+    <string name="help_date_format">Format: Jour/Mois/Année (ex: 01/12/2025)</string>
+    <string name="help_phone_format">Entrez uniquement les chiffres (ex: 0123456789)</string>
+    <string name="help_amount_format">Entrez le montant sans devise (ex: 50000)</string>
+
+    <string name="sort_by_name">Trier par nom</string>
+    <string name="sort_by_date">Trier par date</string>
+    <string name="sort_by_balance">Trier par solde</string>
+    <string name="sort_ascending">Croissant</string>
+    <string name="sort_descending">Décroissant</string>
+
+    <string name="filter_all">Tous</string>
+    <string name="filter_paid">Payés</string>
+    <string name="filter_pending">En attente</string>
+    <string name="filter_overdue">En retard</string>
+
+    <string name="loading">Chargement…</string>
+    <string name="saving">Enregistrement…</string>
+    <string name="deleting">Suppression…</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_clients">Clients</string>
+    <string name="nav_reports">Rapports</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <string name="report_daily">Rapport quotidien</string>
+    <string name="report_weekly">Rapport hebdomadaire</string>
+    <string name="report_monthly">Rapport mensuel</string>
+    <string name="report_financial">Rapport financier</string>
+
+    <string name="settings_currency">Devise</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_backup">Sauvegarde</string>
+    <string name="settings_restore">Restaurer</string>
+    <string name="settings_about">À propos de l\'app</string>
+
+    <string name="stats_total_clients">Total clients</string>
+    <string name="stats_active_orders">Commandes en cours</string>
+    <string name="stats_pending_payments">Paiements en attente</string>
+    <string name="stats_total_revenue">Revenu total</string>
+
+    <string name="state_loading">Chargement en cours…</string>
+    <string name="state_empty">Aucune donnée disponible</string>
+    <string name="state_error">Une erreur est survenue</string>
+    <string name="state_offline">Mode hors ligne</string>
+    <string name="add_a_picture">Ajouter une photo</string>
+
+    <string name="validation_success">Validation réussie</string>
+    <string name="validation_failed">Veuillez corriger les erreurs</string>
+
+    <string name="notification_new_order">Nouvelle commande</string>
+    <string name="notification_delivery_today">Livraison aujourd\'hui</string>
+    <string name="notification_payment_reminder">Rappel de paiement</string>
+
+    <string name="export_success">Exportation réussie</string>
+    <string name="import_success">Importation réussie</string>
+    <string name="backup_created">Sauvegarde créée</string>
+    <string name="restore_complete">Restauration terminée</string>
+
+    <string name="action_call">Appeler</string>
+    <string name="action_message">Message</string>
+    <string name="action_email">Email</string>
+    <string name="action_share">Partager</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_print">Imprimer</string>
+
+    <string name="confirm_action">Confirmer l\'action</string>
+    <string name="confirm_continue">Continuer</string>
+    <string name="confirm_discard">Annuler les modifications</string>
+
+    <string name="time_now">À l\'instant</string>
+    <string name="time_today">Aujourd\'hui</string>
+    <string name="time_yesterday">Hier</string>
+    <string name="time_tomorrow">Demain</string>
+
+    <string name="format_percentage">%s%%</string>
+    <string name="format_currency">%s FCFA</string>
+    <string name="format_measurement">%s cm</string>
+
+    <string name="payment_paid">Payé</string>
+    <string name="payment_partial">Partiel</string>
+    <string name="payment_unpaid">Impayé</string>
+    <string name="payment_overdue">En retard</string>
+
+    <string name="date">01/12/2025</string>
+    <string name="priority_low">Basse</string>
+    <string name="Commande">Commande</string>
+    <string name="priority_medium">Moyenne</string>
+    <string name="priority_high">Haute</string>
+    <string name="priority_urgent">Urgent</string>
+
+    <string name="category_couture">Couture</string>
+    <string name="category_retouche">Retouche</string>
+    <string name="category_repair">Réparation</string>
+    <string name="category_custom">Sur mesure</string>
+
+    <string name="welcome_title">Bienvenue dans Bumaye App</string>
+    <string name="welcome_subtitle">Gérez vos clients de couture efficacement</string>
+    <string name="welcome_get_started">Commencer</string>
+
+    <string name="onboarding_step1_title">Gérez vos clients</string>
+    <string name="onboarding_step1_desc">Ajoutez et suivez tous vos clients en un seul endroit</string>
+
+    <string name="onboarding_step2_title">Suivez les commandes</string>
+    <string name="onboarding_step2_desc">Gardez un œil sur les dates de commande et de livraison</string>
+
+    <string name="onboarding_step3_title">Gérez les paiements</string>
+    <string name="onboarding_step3_desc">Suivez les avances, soldes et paiements en attente</string>
+
+    <string name="onboarding_step4_title">Enregistrez les mesures</string>
+    <string name="onboarding_step4_desc">Conservez toutes les mesures de vos clients en sécurité</string>
+
+
+    <string name="action_sort">Trier</string>
+    <string name="action_filter">Filtrer</string>
+
+    <string name="sort_name_asc">Nom (A→Z)</string>
+    <string name="sort_name_desc">Nom (Z→A)</string>
+    <string name="sort_date_asc">Date (Plus ancien)</string>
+    <string name="sort_date_desc">Date (Plus récent)</string>
+    <string name="sort_balance_asc">Solde (Plus bas)</string>
+    <string name="sort_balance_desc">Solde (Plus haut)</string>
+
+</resources>

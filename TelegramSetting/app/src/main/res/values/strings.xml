@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Telegram Setting</string>
+
+    <!-- Toolbar descriptions -->
+    <string name="description_back">Back</string>
+    <string name="description_qr">QR Code</string>
+    <string name="description_search">Search</string>
+    <string name="description_menu">Menu</string>
+    <string name="description_profil">Profile picture</string>
+    <string name="description_camera">Camera</string>
+
+    <!-- Profile -->
+    <string name="set_photo">On line</string>
+
+    <!-- Account Section -->
+    <string name="count_section">Account</string>
+    <string name="number">+228 91032232</string>
+    <string name="edit_number">Tap to change phone number</string>
+    <string name="username_icon">Username icon</string>
+    <string name="username">@username</string>
+
+    <!-- Bio Section -->
+    <string name="bio_section">Bio</string>
+    <string name="add_bio">Add a few words about yourself</string>
+
+    <!-- Settings Section -->
+    <string name="settings_section">Settings</string>
+    <string name="chat_settings">Chat Settings</string>
+    <string name="privacy_security">Privacy and Security</string>
+    <string name="notifications_sounds">Notifications and Sounds</string>
+    <string name="data_and_storage">Data and Storage</string>
+    <string name="power_saving">Power Saving</string>
+    <string name="chat_folders">Chat Folders</string>
+    <string name="device">Devices</string>
+    <string name="language">Language</string>
+    <string name="end">English</string>
+    <string name="premium_telegram">Telegram Premium</string>
+    <string name="my_stars">My Stars</string>
+    <string name="telegram_business">Telegram Business</string>
+    <string name="gift">Send a Gift</string>
+
+    <!-- Icons descriptions -->
+    <string name="chat_icon">Chat icon</string>
+    <string name="privacy_icon">Privacy icon</string>
+    <string name="notification_icon">Notification icon</string>
+    <string name="storage_icon">Storage icon</string>
+    <string name="power_icon">Power icon</string>
+    <string name="folders_icon">Folders icon</string>
+    <string name="device_icon">Device icon</string>
+    <string name="language_icon">Language icon</string>
+    <string name="premium_icon">Premium icon</string>
+    <string name="stars_icon">Stars icon</string>
+    <string name="business_icon">Business icon</string>
+    <string name="gift_icon">Gift icon</string>
+
+    <!-- Help Section -->
+    <string name="help">Help</string>
+    <string name="ask_question">Ask a Question</string>
+    <string name="telegram_fack">Telegram FAQ</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="question_icon">Question icon</string>
+    <string name="faq_icon">FAQ icon</string>
+    <string name="privacy_policy_icon">Privacy policy icon</string>
+
+    <!-- Footer -->
+    <string name="telegram_version">Telegram for Android v12.29 (6337) store bundled\narm64-v8a</string>
+</resources>

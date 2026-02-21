@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:title="@string/action_search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/action_sort"
+        app:showAsAction="never">
+        <menu>
+            <item android:id="@+id/sort_name_asc" android:title="@string/sort_name_asc" />
+            <item android:id="@+id/sort_name_desc" android:title="@string/sort_name_desc" />
+            <item android:id="@+id/sort_date_asc" android:title="@string/sort_date_asc" />
+            <item android:id="@+id/sort_date_desc" android:title="@string/sort_date_desc" />
+            <item android:id="@+id/sort_balance_asc" android:title="@string/sort_balance_asc" />
+            <item android:id="@+id/sort_balance_desc" android:title="@string/sort_balance_desc" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_filter"
+        android:title="@string/action_filter"
+        app:showAsAction="never">
+        <menu>
+            <item android:id="@+id/filter_all" android:title="@string/filter_all" />
+            <item android:id="@+id/filter_pending" android:title="@string/filter_pending" />
+            <item android:id="@+id/filter_paid" android:title="@string/filter_paid" />
+            <item android:id="@+id/filter_overdue" android:title="@string/filter_overdue" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/action_about"
+        app:showAsAction="never" />
+
+</menu>

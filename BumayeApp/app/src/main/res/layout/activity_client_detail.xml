@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary"
+    android:orientation="vertical"
+    tools:context=".ClientDetailsActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.MaterialComponents.Toolbar.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/avatar_3"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/colorBackground"
+        app:title="@string/view_details"
+        app:titleTextColor="@color/colorOnPrimary" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="30dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:layout_marginEnd="24dp"
+                    app:cardCornerRadius="55dp"
+                    app:cardElevation="4dp">
+
+                    <ImageView
+                        android:id="@+id/ivPhotoClient"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@string/photo_client"
+                        android:scaleType="centerCrop"
+                        android:src="@android:drawable/ic_menu_camera" />
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvNomPrenoms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/name_client"
+                        android:textColor="@color/orange_500"
+                        android:textSize="26sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvTelephone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/number"
+                        android:textColor="@color/colorBackground"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/btnChangePhoto"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/Changer_photo"
+                        android:textColor="@color/avatar_5"
+                        android:textSize="12sp"
+                        app:icon="@android:drawable/ic_menu_camera"
+                        app:iconSize="16dp"
+                        app:iconTint="@color/colorPrimary"
+                        app:strokeColor="@color/colorPrimary" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="@color/colorSurface"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="6dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        android:text="@string/Informations_générales"
+                        android:textColor="@color/colorOnBackground"
+                        android:textSize="21sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:hint="@string/nom_prenom"
+                        app:startIconDrawable="@android:drawable/ic_menu_camera"
+                        app:startIconTint="@color/avatar_4">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tvNomPrenomsInfo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:textColor="@color/colorBackground"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:hint="@string/telephone"
+                        app:startIconDrawable="@android:drawable/ic_menu_call"
+                        app:startIconTint="@color/avatar_4">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tvTelephoneInfo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:textColor="@color/colorBackground"
+                            android:textSize="16sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="24dp"
+                        android:hint="@string/date_ajout"
+                        app:startIconDrawable="@android:drawable/ic_menu_today"
+                        app:startIconTint="@color/avatar_4">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tvDates"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:textColor="@color/colorBackground"
+                            android:textSize="16sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:text="@string/Situation_financière"
+                        android:textColor="@color/colorOnBackground"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:hint="@string/somme_totale"
+                        app:startIconDrawable="@android:drawable/ic_menu_send"
+                        app:startIconTint="@color/colorSecondary">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tvSommeTotale"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:textColor="@color/blue_700"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:hint="@string/avance"
+                        app:startIconDrawable="@android:drawable/ic_menu_manage"
+                        app:startIconTint="@color/colorSecondary">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tvAvance"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:textColor="@color/green_700" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/reste_payer"
+                        app:startIconDrawable="@android:drawable/ic_menu_info_details"
+                        app:startIconTint="@color/error">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tvReste"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:textColor="@color/error"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/colorSurface"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="6dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        android:text="@string/Mensurations_du_client"
+                        android:textColor="@color/colorOnBackground"
+                        android:textSize="21sp"
+                        android:textStyle="bold" />
+
+                    <androidx.gridlayout.widget.GridLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:alignmentMode="alignBounds"
+                        app:columnCount="2"
+                        app:columnOrderPreserved="false">
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/epaule"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvEpaule"
+                            android:text="@string/cm"
+                            android:textColor="@color/colorOnBackground"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Poitrine"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvPoitrine"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_taille"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurTaille"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Tour_ventrale"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvTourVentrale"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Hanche"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvHanche"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_corsage"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurCorsage"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Ceinture"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvCeinture"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_jupe"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurJupe"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_robe"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurRobe"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_manche"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurManche"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Taille_manche"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvTailleManche"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_pantalon"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurPantalon"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/Longueur_robe_courte"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurRobeCourte"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/T_cuisse"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvTourCuisson"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/L_genoux"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvLongueurGenoux"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/genoux"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvTourGenoux"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                        <TextView
+                            android:paddingStart="0dp"
+                            android:paddingEnd="16dp"
+                            android:text="@string/bas"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            app:layout_columnWeight="1"
+                            tools:ignore="RtlSymmetry" />
+
+                        <TextView
+                            android:id="@+id/tvBas"
+                            android:text="@string/cm"
+                            android:textColor="@color/gray_700"
+                            app:layout_columnWeight="1" />
+
+                    </androidx.gridlayout.widget.GridLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="28dp"
+                        android:layout_marginBottom="12dp"
+                        android:text="@string/autre_remarque"
+                        android:textColor="@color/colorOnSurface"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvAutresMesures"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/orange_500"
+                        android:lineSpacingExtra="4dp"
+                        android:padding="16dp"
+                        android:text="@string/aucune_remarque"
+                        android:textColor="@color/colorOnSurface"
+                        android:textSize="16sp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="60dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
